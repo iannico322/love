@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Girlfriend's Day</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="./heart-png-29.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Page Background Emojis -->
+        <div class="page-emojis">
+            <div class="page-emoji emoji1">💕</div>
+            <div class="page-emoji emoji2">💖</div>
+            <div class="page-emoji emoji3">💗</div>
+            <div class="page-emoji emoji4">💓</div>
+            <div class="page-emoji emoji5">💝</div>
+            <div class="page-emoji emoji6">💘</div>
+            <div class="page-emoji emoji7">💞</div>
+            <div class="page-emoji emoji8">💕</div>
+            <div class="page-emoji emoji9">💖</div>
+            <div class="page-emoji emoji10">💗</div>
+            <div class="page-emoji emoji11">💓</div>
+            <div class="page-emoji emoji12">💝</div>
+            <div class="page-emoji emoji13">💘</div>
+            <div class="page-emoji emoji14">💞</div>
+            <div class="page-emoji emoji15">🌸</div>
+            <div class="page-emoji emoji16">🌺</div>
+            <div class="page-emoji emoji17">🌹</div>
+            <div class="page-emoji emoji18">🦋</div>
+            <div class="page-emoji emoji19">✨</div>
+            <div class="page-emoji emoji20">💫</div>
+        </div>
+        
+        <!-- Floating Memory Images -->
+        <div class="memory-images">
+            <img src="./images/girlfriend1.webp" class="memory-img" alt="Memory 1">
+            <img src="./images/girlfriend2.webp" class="memory-img" alt="Memory 2">
+            <img src="./images/girlfriend3.webp" class="memory-img" alt="Memory 3">
+            <img src="./images/girlfriend4.webp" class="memory-img" alt="Memory 4">
+            <img src="./images/girlfriend7.webp" class="memory-img" alt="Memory 5">
+            <img src="./images/girlfriend8.webp" class="memory-img" alt="Memory 6">
+        </div>
+        
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap">
+                <div class="flap-inner"></div>
+            </div>
+            <div class="envelope-body"></div>
+            
+            <div class="card" id="card">
+                <div class="card-background">
+                    <div class="gradient-bg"></div>
+                    <div class="bubbles">
+                        <div class="bubble bubble1"></div>
+                        <div class="bubble bubble2"></div>
+                        <div class="bubble bubble3"></div>
+                        <div class="bubble bubble4"></div>
+                    </div>
+                    <div class="heart-emojis">
+                        <div class="heart-emoji heart1">💕</div>
+                        <div class="heart-emoji heart2">💖</div>
+                        <div class="heart-emoji heart3">💗</div>
+                      
+                        <div class="heart-emoji heart7">💕</div>
+                        <div class="heart-emoji heart8">💖</div>
+                        <div class="heart-emoji heart9">💗</div>
+                        <div class="heart-emoji heart10">💓</div>
+                    </div>
+                </div>
+                
+                <!-- Multiple Card Slides -->
+                <div class="card-slides">
+                    <!-- Slide 1: Welcome Message -->
+                    <div class="card-slide active" data-slide="0">
+                        <div class="card-content">
+                            <h1 class="main-title animated-text">Happy<br>Girlfriend's<br>Day</h1>
+                            <p class="subtitle animated-text-delay">to the most beautiful person ever</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2: Image Slide -->
+                    <div class="card-slide" data-slide="1">
+                        <div class="card-content">
+                            <div class="image-display">
+                                <img src="./images/girlfriend1.webp" class="featured-image" alt="Beautiful moment">
+                                <p class="image-caption animated-text-delay">meeting you was the highlight of my life</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3: Flowers -->
+                    <div class="card-slide" data-slide="2">
+                        <div class="card-content">
+                            <div class="flowers-content">
+                                <h2 class="flower-title animated-text">Flowers for you,<br>my love!</h2>
+                                <div class="flower-icon">🌸</div>
+                                <p class="flower-text animated-text-delay">just like my love for you, this flower<br>will never die</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 4: Love Letter -->
+                    <div class="card-slide" data-slide="3">
+                        <div class="card-content">
+                            <div class="letter-content">
+                                <h3 class="letter-greeting animated-text">Dear Love,</h3>
+                                <p class="letter-text animated-text-delay">
+                                    
+                                    Thank you for being my constant, my safe space, and my
+                                    favorite person. You make everything better just by
+                                    being you.
+                                    <br><br>
+                                    I love you always — today and every day.
+                                    <br>Happy Girlfriend's Day, Love!
+                                </p>
+                                <p class="letter-signature animated-text-delay-2">Love, Nico</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Navigation -->
+                <!-- <div class="card-navigation">
+                    <button class="nav-btn prev-btn" id="prevCardBtn">❮</button>
+                    <button class="nav-btn next-btn" id="nextCardBtn">❯</button>
+                    <div class="card-dots">
+                        <span class="card-dot active" data-slide="0"></span>
+                        <span class="card-dot" data-slide="1"></span>
+                        <span class="card-dot" data-slide="2"></span>
+                        <span class="card-dot" data-slide="3"></span>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+        
+        <div class="click-instruction" id="clickInstruction">
+            <p>💌 Click the envelope to open your surprise!</p>
+        </div>
+    </div>
+    
+    <audio id="bgMusic" src="./music.mp3" loop></audio>
+    <script src="./js/main.js"></script>
+</body>
+</html>
